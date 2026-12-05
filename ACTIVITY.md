@@ -1,4 +1,4 @@
 # imagae
 
 ## Update Log
-- Initialized activity tracking.
+- Started tracking repository activity.
