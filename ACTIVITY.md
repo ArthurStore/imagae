@@ -1,4 +1,4 @@
 # imagae
 
 ## Update Log
-- Initialized activity tracking.
+- Initialized activity tracking. [Pending timestamp sync]
